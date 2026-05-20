@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; background: #f7f7f7; }
+.container { max-width: 640px; margin: 40px auto; background: #fff; padding: 20px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.06);} 
+h1 { margin: 0 0 12px 0; }
+.new-todo { display:flex; gap:8px; margin-bottom:12px; }
+.new-todo input { flex:1; padding:8px; }
+.new-todo button { padding:8px 12px; }
+.todos { list-style:none; padding:0; margin:0; }
+.todo-item { display:flex; align-items:center; justify-content:space-between; padding:8px 6px; border-bottom:1px solid #eee; }
+.todo-item .title { margin-left:8px; }
+.todo-item .del { background:transparent; border:0; color:#888; cursor:pointer; }
